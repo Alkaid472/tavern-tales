@@ -4,6 +4,24 @@
 
 Built for the Gnome Tavern Hackathon (DoraHacks). Not affiliated with or endorsed by Gno.land.
 
+## 🌐 Live on Gno.land testnet
+
+Tavern Tales is deployed on the **Onyx testnet** (`onyx-1`, the current Gno.land testnet):
+
+- **Realm (gnoweb):** https://onyx.testnets.gno.land/r/g160893qqzvq9x6xzcd0x73edhyrnkdfnpf7erfa/taverntales
+- **First tale:** https://onyx.testnets.gno.land/r/g160893qqzvq9x6xzcd0x73edhyrnkdfnpf7erfa/taverntales:tale/1
+- **Package path:** `gno.land/r/g160893qqzvq9x6xzcd0x73edhyrnkdfnpf7erfa/taverntales`
+- **Deployer address:** `g160893qqzvq9x6xzcd0x73edhyrnkdfnpf7erfa`
+
+Gno.land testnets only allow permissionless deploys under an address namespace, so the live realm uses `r/g160893qqzvq9x6xzcd0x73edhyrnkdfnpf7erfa/taverntales` instead of `r/alkaid472/taverntales` (the code is otherwise identical). Open a tale or add a line straight from gnoweb's action links, or with gnokey:
+
+```bash
+gnokey maketx call -pkgpath gno.land/r/g160893qqzvq9x6xzcd0x73edhyrnkdfnpf7erfa/taverntales \
+  -func AddLine -args 1 -args "Your line here" \
+  -gas-fee 1000000ugnot -gas-wanted 10000000 -max-deposit 10000000ugnot \
+  -broadcast -chainid onyx-1 -remote https://rpc.onyx.testnets.gno.land:443 YOURKEY
+```
+
 ## Demo
 
 ▶️ Demo video: [demo/tavern-tales-demo.mp4](demo/tavern-tales-demo.mp4) (63 s, captioned)
